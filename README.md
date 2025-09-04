@@ -1,5 +1,6 @@
 # compio
 **Greenscreen compositing toolkit for Unreal Engine 5 Composure (non-LED stages).**
+<img width="2556" height="774" alt="image" src="https://github.com/user-attachments/assets/7f725021-4e00-4c5c-965e-65f3acd948f2" />
 
 Compio pairs a flicker-stable Lumen CG capture with a clean Composure setup
 for camera-tracked greenscreen shoots. It’s built for greenscreen stages where
